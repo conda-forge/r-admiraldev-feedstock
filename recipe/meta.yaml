@@ -3,7 +3,7 @@
 
 package:
   name: r-admiraldev
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 6ef38b6e85050a43953a61798c7a936ce31d7521ff3256b7f8742c8b20cecc84
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
